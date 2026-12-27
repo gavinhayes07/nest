@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nest Budget</title>
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Nest">
+<meta name="theme-color" content="#14213d">
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--mute:#66728a;--line:#e1e6ee;--blue:#2f5be7;--save:#0b8f63;--inv:#7c4ddb;--spend:#d9513f;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1321;--card:#172036;--ink:#eef2fb;--mute:#97a3bd;--line:#29344f;--blue:#7496ff;--save:#3ccc97;--inv:#ab8bfa;--spend:#ff8373}}
+*{box-sizing:border-box;margin:0}body{font:16px/1.45 -apple-system,system-ui,sans-serif;background:var(--bg);color:var(--ink);padding:env(safe-area-inset-top) 0 calc(90px + env(safe-area-inset-bottom))}
+main{max-width:860px;margin:auto;padding:16px}h1{font-size:28px;margin:4px 0 14px}h2{font-size:18px;margin:24px 0 8px}
+.num{font-family:ui-rounded,-apple-system,sans-serif;font-variant-numeric:tabular-nums;font-weight:700}
+.hero{background:#14213d;color:#fff;border-radius:24px;padding:22px}.hero .num{font-size:clamp(40px,12vw,60px);line-height:1.1}.hero small{opacity:.8;display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.card,.list{background:var(--card);border-radius:16px;padding:14px}.card .num{font-size:24px}button.card{text-align:left;border-top:4px solid var(--c)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;border-top:1px solid var(--line);width:100%;text-align:left}.row:first-child{border:0}
+small{color:var(--mute);font-size:13px}
+button,input,select{font:inherit;color:inherit;border:0;background:none;touch-action:manipulation}button{cursor:pointer}
+.btn{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-weight:600}.pri{background:var(--blue);border-color:var(--blue);color:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.on{color:var(--blue);font-weight:700}
+.bar{display:flex;height:18px;border-radius:9px;overflow:hidden;background:var(--line);margin:8px 0}
+.chart{display:flex;gap:10px;align-items:flex-end;height:140px}.chart>div{flex:1;text-align:center}.chart i{display:inline-block;width:38%;margin:1px;border-radius:5px 5px 0 0}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:center;background:var(--card);border-top:1px solid var(--line);padding:6px 2px calc(6px + env(safe-area-inset-bottom))}
+nav button{flex:1;max-width:110px;font-size:11px;color:var(--mute)}nav button b{display:block;font-size:20px;font-weight:400}nav .on{color:var(--blue)}
+dialog{border:0;border-radius:22px;background:var(--card);color:var(--ink);width:min(440px,94vw);padding:20px}dialog::backdrop{background:#0008}
+label{display:block;margin:10px 0;font-size:13px;color:var(--mute)}label input,label select{display:block;width:100%;min-width:0;min-height:46px;margin-top:4px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font-size:17px}
+</style></head><body><main id="app"></main><nav id="nav"></nav><dialog id="dlg"></dialog>
+<script src="app.js"></script></body></html>
